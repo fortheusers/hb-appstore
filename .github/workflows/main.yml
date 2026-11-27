@@ -5,6 +5,7 @@ on:
     branches:
       - main 
       - 2.4-newabi
+      - vita
   pull_request:
     branches:
       - main
@@ -19,12 +20,14 @@ jobs:
             ext: wuhb
           - platform: switch
             ext: nro
+          - platform: vita
+            ext: vpk
           # - platform: 3ds
           #   ext: 3dsx
           # - platform: wii
           #   ext: dol
     container:
-      image: ghcr.io/fortheusers/sealeo:evo
+      image: ghcr.io/fortheusers/sealeo:vita
     steps:
     - uses: actions/checkout@main
       with:

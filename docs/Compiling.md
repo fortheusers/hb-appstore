@@ -8,8 +8,8 @@ The easiest way to build is using the [Sealeo](https://github.com/fortheusers/se
 ```
 git clone --recursive https://github.com/fortheusers/hb-appstore.git
 cd hb-appstore
-docker run -v $(pwd):/code -it ghcr.io/fortheusers/sealeo:evo /bin/bash
-make switch    # or wiiu, wii, 3ds, pc
+docker run -v $(pwd):/code -it ghcr.io/fortheusers/sealeo:vita /bin/bash
+make switch    # or wiiu, wii, 3ds, vita, pc
 ```
 
 Depending on which platform you chose, `appstore.nro` or `appstore.rpx` should now be sitting in the cloned directory. When building for Wii U, an `appstore.wuhb` file will also be present.
